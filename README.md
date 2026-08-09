@@ -1,10 +1,12 @@
+
+
 # Travel Chatbot on Slack
 
 The purpose of this project is to build a simple chatbot where a user can request flight prices through conversation.
 
 The project was originally assigned at 1000ml - an institution for practical AI based in Toronto. Presentation of results can be found in this repo as well. Note that work is added onto this repo in a ongoing basis and so the slides represents progress during Feb 2020.
 
-## Prerequsite
+## Prerequisites
 Notebook and script are written in Python 3. The libraries used for this project are listed under the `requirements.txt` file. It is recommended to first set up a virtual environment and then install the libraries with:
 
 ```bash
